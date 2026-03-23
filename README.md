@@ -172,7 +172,6 @@ Replace `{playerId}` with the actual player ID.
 Valid roles for players:
 - `batsman`
 - `bowler`
-- `allRounder`
 
 ---
 
